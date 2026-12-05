@@ -1,3 +1,4 @@
+# Writes the confirmed entry text to /output/entry.txt
 import os
 
 ENTRY = "I didn't drop your call — I was buffering the silence so the Wi-Fi could hear itself think. You're welcome."
